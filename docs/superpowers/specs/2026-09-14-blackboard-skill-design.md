@@ -1,5 +1,7 @@
 # Blackboard Skill v1 设计
 
+> 历史记录，仅适用于旧版并发写入脚本。当前用法见 [Blackboard](../../../skills/blackboard/SKILL.md)。
+
 日期：2026-09-14；2026-09-15 更新为 patch + save  
 状态：用户已授权实现；包含独立 agent 调查场景修订  
 方法：superpowers:brainstorming，架构设计路径  

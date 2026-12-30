@@ -1,5 +1,7 @@
 # Blackboard patch + save 交付验证
 
+> 历史记录，仅适用于旧版并发写入脚本。当前用法见 [Blackboard](../skills/blackboard/SKILL.md)。
+
 日期：2026-09-15
 项目：`/Users/taven/WorkSpace/mine/taven-skills`
 

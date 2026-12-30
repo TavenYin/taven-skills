@@ -1,5 +1,7 @@
 # Blackboard Implementation Plan
 
+> 历史记录，仅适用于旧版并发写入脚本。当前用法见 [Blackboard](../../../skills/blackboard/SKILL.md)。
+
 **Goal:** 多个独立 agent 在同一台机器上，从不同方向调查问题，并安全维护共享 Markdown。
 **Architecture:** 一个 skill 加一个 Python 标准库 CLI；身份是署名，文档无固定结构。
 **Tech Stack:** Python 3.9+，macOS/Linux，fcntl 系统锁。
